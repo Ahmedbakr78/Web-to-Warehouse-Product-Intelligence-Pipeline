@@ -37,7 +37,7 @@ jobs:
           sed 's|\.\./docs/assets/|docs/assets/|g' website/index.html > _pages/index.html
           touch _pages/.nojekyll
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _pages
 
